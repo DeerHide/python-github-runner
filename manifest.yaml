@@ -40,6 +40,7 @@ cache:
   # Floating tags miss SHA lookups under ACTIONS_RUNNER_ACTION_ARCHIVE_CACHE.
   actions:
     - actions/checkout@v6.0.2
+    - actions/checkout@v6.0.3
     - actions/cache@v5.0.3
     - actions/cache/restore@v5.0.3
     - actions/cache/save@v5.0.3
