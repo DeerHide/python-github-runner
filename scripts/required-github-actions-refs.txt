@@ -2,7 +2,7 @@
 # Kept in sync by scripts/check_action_cache_coverage.sh against a local checkout.
 # Update when github-actions pins change; CI fails if any line is missing from
 # manifest.yaml cache.actions.
-actions/checkout@v6.0.2
+actions/checkout@v6.0.3
 actions/cache@v5.0.3
 actions/cache/restore@v5.0.3
 actions/cache/save@v5.0.3
