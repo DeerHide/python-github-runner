@@ -1,4 +1,4 @@
-ARG RUNNER_VERSION=2.338.2
+ARG RUNNER_VERSION=2.339.0
 
 FROM ghcr.io/actions/actions-runner:${RUNNER_VERSION} AS base
 
