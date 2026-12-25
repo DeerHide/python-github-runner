@@ -54,7 +54,7 @@ RUN curl -fsSL https://aquasecurity.github.io/trivy-repo/deb/public.key \
     && rm -rf /var/lib/apt/lists/*
 
 # Install syft (SBOM generator)
-ARG SYFT_VERSION=1.50.0
+ARG SYFT_VERSION=1.58.0
 RUN curl -sSL -o /tmp/syft.tgz \
       "https://github.com/anchore/syft/releases/download/v${SYFT_VERSION}/syft_${SYFT_VERSION}_linux_amd64.tar.gz" \
     && tar -xzf /tmp/syft.tgz -C /tmp syft \
@@ -63,7 +63,7 @@ RUN curl -sSL -o /tmp/syft.tgz \
     && rm -f /tmp/syft.tgz
 
 # Install grype (vulnerability scanner)
-ARG GRYPE_VERSION=0.116.1
+ARG GRYPE_VERSION=0.124.0
 RUN curl -sSL -o /tmp/grype.tgz \
       "https://github.com/anchore/grype/releases/download/v${GRYPE_VERSION}/grype_${GRYPE_VERSION}_linux_amd64.tar.gz" \
     && tar -xzf /tmp/grype.tgz -C /tmp grype \
@@ -89,13 +89,13 @@ RUN curl -sSL -o /usr/local/bin/hadolint \
     && chmod +x /usr/local/bin/hadolint
 
 # Install yq (YAML processor)
-ARG YQ_VERSION=4.53.3
+ARG YQ_VERSION=4.55.1
 RUN curl -sSL -o /usr/local/bin/yq \
       "https://github.com/mikefarah/yq/releases/download/v${YQ_VERSION}/yq_linux_amd64" \
     && chmod +x /usr/local/bin/yq
 
 # Install Argo Workflows CLI
-ARG ARGO_VERSION=4.0.8
+ARG ARGO_VERSION=4.0.17
 RUN curl -sSL -o /tmp/argo-linux-amd64.gz \
       "https://github.com/argoproj/argo-workflows/releases/download/v${ARGO_VERSION}/argo-linux-amd64.gz" \
     && gunzip /tmp/argo-linux-amd64.gz \
@@ -103,26 +103,26 @@ RUN curl -sSL -o /tmp/argo-linux-amd64.gz \
     && chmod +x /usr/local/bin/argo
 
 # Install Kargo CLI
-ARG KARGO_VERSION=1.11.0
+ARG KARGO_VERSION=1.11.15
 RUN curl -sSL -o /usr/local/bin/kargo \
       "https://github.com/akuity/kargo/releases/download/v${KARGO_VERSION}/kargo-linux-amd64" \
     && chmod +x /usr/local/bin/kargo
 
 # Install Chainloop CLI (supply-chain attestation craft against red control plane)
-ARG CHAINLOOP_VERSION=1.105.4
+ARG CHAINLOOP_VERSION=1.143.0
 RUN curl -sSL -o /usr/local/bin/chainloop \
       "https://github.com/chainloop-dev/chainloop/releases/download/v${CHAINLOOP_VERSION}/chainloop-linux-amd64" \
     && chmod +x /usr/local/bin/chainloop \
     && chainloop version
 
 # Install kubectl (in-cluster kpack Build CRs from green ARC runners)
-ARG KUBECTL_VERSION=1.36.3
+ARG KUBECTL_VERSION=1.36.8
 RUN curl -sSL -o /usr/local/bin/kubectl \
       "https://dl.k8s.io/release/v${KUBECTL_VERSION}/bin/linux/amd64/kubectl" \
     && chmod +x /usr/local/bin/kubectl
 
 # Install GitHub CLI (workflows calling `gh api`, e.g. dependency-graph snapshots)
-ARG GH_CLI_VERSION=2.97.0
+ARG GH_CLI_VERSION=2.108.0
 RUN curl -sSL -o /tmp/gh.tgz \
       "https://github.com/cli/cli/releases/download/v${GH_CLI_VERSION}/gh_${GH_CLI_VERSION}_linux_amd64.tar.gz" \
     && tar -xzf /tmp/gh.tgz -C /tmp "gh_${GH_CLI_VERSION}_linux_amd64/bin/gh" \
@@ -132,14 +132,14 @@ RUN curl -sSL -o /tmp/gh.tgz \
     && gh --version
 
 # Install pack (Cloud Native Buildpacks CLI)
-ARG PACK_VERSION=0.40.8
+ARG PACK_VERSION=0.41.0
 RUN curl -sSL -o /tmp/pack.tgz \
       "https://github.com/buildpacks/pack/releases/download/v${PACK_VERSION}/pack-v${PACK_VERSION}-linux.tgz" \
     && tar -xzf /tmp/pack.tgz -C /usr/local/bin/ \
     && rm /tmp/pack.tgz
 
 # Install crane (daemonless OCI append/push for kpack -src images; no userns)
-ARG CRANE_VERSION=0.21.8
+ARG CRANE_VERSION=0.22.1
 RUN curl -sSL -o /tmp/crane.tgz \
       "https://github.com/google/go-containerregistry/releases/download/v${CRANE_VERSION}/go-containerregistry_Linux_x86_64.tar.gz" \
     && tar -xzf /tmp/crane.tgz -C /tmp crane \
@@ -149,7 +149,7 @@ RUN curl -sSL -o /tmp/crane.tgz \
     && crane version
 
 # Install Node.js (bundles npm and npx)
-ARG NODE_VERSION=24.18.0
+ARG NODE_VERSION=24.24.0
 RUN curl -sSL -o /tmp/node.tgz \
       "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-x64.tar.gz" \
     && tar -xzf /tmp/node.tgz -C /usr/local --strip-components=1 \
@@ -186,7 +186,7 @@ RUN npm install --prefix /tmp/openapi-tools --omit=dev --no-package-lock \
     && rm -rf /root/.npm
 
 # Install oasdiff (OpenAPI diff and breaking-change detection)
-ARG OASDIFF_VERSION=1.27.0
+ARG OASDIFF_VERSION=1.46.0
 RUN curl -sSL -o /tmp/oasdiff.tgz \
       "https://github.com/Tufin/oasdiff/releases/download/v${OASDIFF_VERSION}/oasdiff_${OASDIFF_VERSION}_linux_amd64.tar.gz" \
     && tar -xzf /tmp/oasdiff.tgz -C /tmp oasdiff \
