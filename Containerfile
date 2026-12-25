@@ -109,7 +109,7 @@ RUN curl -sSL -o /usr/local/bin/kargo \
     && chmod +x /usr/local/bin/kargo
 
 # Install Chainloop CLI (supply-chain attestation craft against red control plane)
-ARG CHAINLOOP_VERSION=1.143.0
+ARG CHAINLOOP_VERSION=1.119.0
 RUN curl -sSL -o /usr/local/bin/chainloop \
       "https://github.com/chainloop-dev/chainloop/releases/download/v${CHAINLOOP_VERSION}/chainloop-linux-amd64" \
     && chmod +x /usr/local/bin/chainloop \
