@@ -234,3 +234,51 @@ CVE-2026-119192 exp:2027-01-08
 #
 # .NET Microsoft.AspNetCore.WebUtilities shipped by actions-runner.
 CVE-2026-114149 exp:2027-01-08
+#
+# 2026-12-25: left after bumping every pinned CLI to its latest release (kargo,
+# argo and kubectl to the latest patch of their minor). Short expiry on purpose:
+# review again when it lapses and drop whatever upstream has rebuilt.
+#
+# tar 7.5.22 inside the npm bundled with Node.js (usr/local/lib/node_modules/npm).
+# NODE_VERSION 24.24.0 is the latest 24.x and 26.x ships the same copy; the fixes
+# are in tar 7.5.24 / 8.0.x and need a new node/npm release.
+CVE-2026-140118 exp:2027-01-25
+CVE-2026-140119 exp:2027-01-25
+CVE-2026-140229 exp:2027-01-25
+CVE-2026-140230 exp:2027-01-25
+CVE-2026-140231 exp:2027-01-25
+CVE-2026-140234 exp:2027-01-25
+CVE-2026-140235 exp:2027-01-25
+CVE-2026-140236 exp:2027-01-25
+CVE-2026-140238 exp:2027-01-25
+CVE-2026-140239 exp:2027-01-25
+CVE-2026-140240 exp:2027-01-25
+CVE-2026-140241 exp:2027-01-25
+CVE-2026-140242 exp:2027-01-25
+CVE-2026-140244 exp:2027-01-25
+CVE-2026-140245 exp:2027-01-25
+CVE-2026-140246 exp:2027-01-25
+CVE-2026-140247 exp:2027-01-25
+CVE-2026-140248 exp:2027-01-25
+CVE-2026-140249 exp:2027-01-25
+CVE-2026-140250 exp:2027-01-25
+CVE-2026-140251 exp:2027-01-25
+CVE-2026-140252 exp:2027-01-25
+#
+# net/http DNS label length (golang.org/x/net, fixed 0.64.0; Go stdlib, fixed
+# 1.26.12 / 1.27.5). Base image containerd, containerd-shim-runc-v2, ctr and runc
+# (actions-runner 2.339.1 is the latest); dive 0.13.1 (no newer release); and the
+# latest crane 0.22.1, grype 0.124.0, syft 1.58.0, kargo 1.11.15, kubectl 1.36.8.
+CVE-2026-97044 exp:2027-01-25
+#
+# Go stdlib (fixed 1.26.12 / 1.27.5) in dive 0.13.1 (Go 1.24.1), crane 0.22.1
+# (Go 1.26.6), kargo 1.11.15 (Go 1.27.4) and kubectl 1.36.8. All are the latest
+# release (kargo, kubectl: of their minor). CVE-2026-97050 is kargo only.
+CVE-2026-97048 exp:2027-01-25
+CVE-2026-97049 exp:2027-01-25
+CVE-2026-97050 exp:2027-01-25
+CVE-2026-97053 exp:2027-01-25
+#
+# klauspost/compress (fixed 1.20.2) in dive 0.13.1 and crane 0.22.1, both the
+# latest release.
+CVE-2026-116591 exp:2027-01-25
