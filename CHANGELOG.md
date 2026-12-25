@@ -1,3 +1,20 @@
+## [1.14.0](https://github.com/DeerHide/python-github-runner/compare/v1.13.0...v1.14.0) (2026-12-25)
+
+### Features
+
+* cache actions/checkout v6.0.3 for SHA-256 repositories ([#25](https://github.com/DeerHide/python-github-runner/issues/25)) ([25f7f4d](https://github.com/DeerHide/python-github-runner/commit/25f7f4d5472c3cb6d37a6a056c7e9ea6da20df38))
+* cache actions/create-github-app-token for the release bot ([#24](https://github.com/DeerHide/python-github-runner/issues/24)) ([f42c80e](https://github.com/DeerHide/python-github-runner/commit/f42c80e66a6ddcbbe2213195052380eb44489f75))
+* nightly rebuild to refresh base image and cached actions ([d2bc87e](https://github.com/DeerHide/python-github-runner/commit/d2bc87ed8388cd98c3c1fd800f4f19ad98d01434))
+
+### Bug Fixes
+
+* **deps:** pass the image scan again so a new runner image is released ([#26](https://github.com/DeerHide/python-github-runner/issues/26)) ([9042336](https://github.com/DeerHide/python-github-runner/commit/90423366b33254f0b660eff8cedce70698e34e04))
+* **deps:** update github actions runner to 2.338.0 ([9242c8d](https://github.com/DeerHide/python-github-runner/commit/9242c8d805d0278f0fc68f4359be09769ef9c422))
+* **deps:** update github actions runner to 2.338.1 ([8a30c4c](https://github.com/DeerHide/python-github-runner/commit/8a30c4ce70aece274efdb43e59d9090cce645c26))
+* **deps:** update github actions runner to 2.338.2 ([ec51693](https://github.com/DeerHide/python-github-runner/commit/ec516937b61874617432559cc20dd3fa6e9c2e67))
+* **deps:** update github actions runner to 2.339.0 ([b32dbd1](https://github.com/DeerHide/python-github-runner/commit/b32dbd19a5ee9579ac6a0cb73dde29be826b232c))
+* **deps:** update github actions runner to 2.339.1 ([d387e46](https://github.com/DeerHide/python-github-runner/commit/d387e46da97bf2d0eeb63759b9dc297c69f91048))
+
 ## [1.13.0](https://github.com/DeerHide/python-github-runner/compare/v1.12.0...v1.13.0) (2026-09-08)
 
 ### Features
